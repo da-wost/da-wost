@@ -1,6 +1,6 @@
 # im wost hi
 
-### dont ask to c+h just go for it
+### c+h is ok
 
 i really like that handsome devil okay
 
